@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -10,6 +11,52 @@
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" href="images/favicon.png">
 
+<style>
+.blog-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.blog-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    margin-top: 35px;
+    margin-bottom: 40px;
+}
+
+.blog-actions .btn {
+    position: static;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 15px 28px;
+    min-height: 48px;
+    max-width: 100%;
+    box-sizing: border-box;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.blog-coming-soon {
+    margin-top: 50px;
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #e7c15d;
+}
+
+.blog-copyright {
+    margin-top: 45px;
+    font-size: 14px;
+    color: #ccc;
+    line-height: 1.6;
+}
+</style>
+
 </head>
 
 <body>
@@ -18,14 +65,15 @@
 
 <div class="section-title">
 <p>1600MJ BLOG</p>
+
 <h2 style="font-size:clamp(36px,6vw,72px);">
 Insights, Reflections &amp; Awakening Notes
 </h2>
 </div>
 
-<div style="max-width:800px;margin:auto;text-align:center;">
+<div class="blog-content">
 
-<p style="font-size:22px;line-height:1.8;">
+<p style="font-size:22px;line-height:1.8;margin-bottom:18px;">
 Welcome to the official blog of
 <strong>1600 Mega Joules</strong>.
 </p>
@@ -39,7 +87,7 @@ and practical ideas for unlocking
 your hidden potential.
 </p>
 
-<p style="margin-top:50px;font-size:28px;color:#e7c15d;">
+<p class="blog-coming-soon">
 Coming Soon
 </p>
 
@@ -49,14 +97,14 @@ articles, stories and reflections on the official
 author website of Bibhu Acharya.
 </p>
 
+<div class="blog-actions">
+
 <a href="https://bibhuacharya.com/journal.html"
 class="btn btn-gold"
 target="_blank"
 rel="noopener noreferrer">
 Explore Journal &amp; Articles →
 </a>
-
-<br><br>
 
 <a href="https://bibhuacharya.com/"
 class="btn btn-dark"
@@ -65,13 +113,13 @@ rel="noopener noreferrer">
 Official Author Website →
 </a>
 
-<br><br>
-
 <a href="index.html" class="btn btn-gold">
 ← Back to Home
 </a>
 
-<p style="margin-top:50px;font-size:14px;color:#ccc;">
+</div>
+
+<p class="blog-copyright">
 © 2026 Bibhu Acharya. All rights reserved.
 </p>
 
