@@ -449,7 +449,7 @@ button,
   }
 
   .hero {
-    padding: 110px 24px 70px;
+    padding: 40px 16px 48px;
     text-align: center;
   }
 
@@ -676,3 +676,20 @@ color:#f5f5f5;
     width: 100%;
   }
 }
+
+/* Consolidated mobile acceptance and intrinsic image sizing */
+.book-cover,.card img,.author-image img {height:auto;}
+:focus-visible {outline:2px solid #e7c15d;outline-offset:4px;}
+@media(max-width:768px){
+ .hero {min-height:0;gap:24px;}
+ .hero-visual {min-height:0;padding:12px 0 24px;}
+ .hero-visual .sun {width:min(300px,78vw);height:min(300px,78vw);}
+ .hero-left h1 {font-size:clamp(48px,16vw,72px);}
+ .hero-left h1 span {font-size:clamp(34px,12vw,58px);}
+ .card-hint {text-align:center;font-size:.95rem;padding:0 12px 18px;}
+ .grid {grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr)) !important;}
+ .author-content {min-width:0;}
+ .news-form input {max-width:100%;}
+ .book-text {padding:24px 18px;}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
